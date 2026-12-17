@@ -1,5 +1,8 @@
 # Midnight Pantry Rescue Recipe Cards
 
+Bounty: [make.fun](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
+
+
 ![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9.svg)
 ![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Oksidasi13/midnight-pantry-01/rank.svg)
 ![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Oksidasi13/midnight-pantry-01/reward.svg)
